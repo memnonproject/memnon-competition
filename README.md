@@ -6,12 +6,12 @@ The project draws inspiration from the Vocal Memnon and other historical precede
 
 Introductory/historical videos:
 
-* Solar Thermal Organ Prototype
+* Solar Thermal Organ Prototype - example from the archive
     https://www.youtube.com/watch?v=Vv0ulNLRkWM
-* Animated Conceptual Designs of Solar Music Sculptures
+* Animated Conceptual Designs of Solar Music Sculptures - early CAD animations
     https://www.youtube.com/watch?v=jtqR-WuZHnU
   
 Attached files are:
-1) Introductory paper: historical background, basic technical concepts, conceptual designs, and references.
-2) Audio example: solar thermal music experiment
+1) "Memnon and Solar Thermal Music" paper: Start here for historical background, basic technical concepts, conceptual designs, and references.
+2) solarthermalmusic1.mp3: Listen to actual "music" created by a solar thermal music sculpture prototype
    
